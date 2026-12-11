@@ -2,16 +2,6 @@
 
 A responsive, static website implementation using custom HTML, CSS and JavaScript, with GSAP + ScrollTrigger enhancement and a native scroll-progress fallback.
 
-## Run locally
-
-Open `index.html` in a modern browser, or run a local server from this folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
 ## Included
 
 - Responsive navigation and cinematic emerald / antique-gold visual system.
